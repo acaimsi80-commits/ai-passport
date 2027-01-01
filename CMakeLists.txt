@@ -1,2 +1,4 @@
-idf_component_register(SRCS "main.c" "prayer.c" "solat_data.c" INCLUDE_DIRS "."
-                       REQUIRES bsp esp_timer nvs_flash)
+cmake_minimum_required(VERSION 3.16)
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+
+project(FoloToy-AI-Passport)
